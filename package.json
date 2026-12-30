@@ -41,7 +41,7 @@
     "@babel/preset-env": "7.13.9",
     "@babel/preset-react": "7.12.13",
     "@babel/register": "7.13.8",
-    "@babel/runtime": "7.13.9",
+    "@babel/runtime": "7.29.20",
     "autoprefixer": "^10.4.20",
     "babel-loader": "8.2.2",
     "chai": "4.3.3",
@@ -71,7 +71,7 @@
   "dependencies": {
     "@babel/compat-data": "7.13.8",
     "@babel/polyfill": "7.12.1",
-    "axios": "0.34.0",
+    "axios": "0.36.0",
     "classnames": "2.2.6",
     "react": "16.14.0",
     "react-dom": "16.14.0",
